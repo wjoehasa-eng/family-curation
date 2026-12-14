@@ -1,0 +1,19 @@
+{
+  "name": "우리집 큐레이션",
+  "short_name": "우리집 큐레이션",
+  "description": "김대석 셰프 집밥 · 가성비 놀이템 · 주말 나들이를 한곳에 모아 보는 우리집 추천 보관함",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f5f9",
+  "theme_color": "#ffffff",
+  "categories": ["lifestyle", "food", "travel"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
